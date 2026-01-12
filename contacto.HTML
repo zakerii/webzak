@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <meta name="description" content="Portafolio de Zakhar Oleksenko Shapoval - Estudiante de 2D  Y 3D,Entronos Interactivos y videojuegos">
+    <meta name="keywords" content="Zakhar Oleksenko Shapoval, Animacion 2D, Animacion 3D, Entornos Interactivos, Videojuegos, Portafolio, Estudiante">
+    <meta name="author" content="Zakhar Oleksenko Shapoval">
+    <link rel="icon" type="" href="Imagenes/LOGO.png">
+    <link rel="stylesheet" href="Estilos.css"> <!-- Enlazar el archivo CSS externo -->
+</head>
+<body class="page contacto"> <!--cuerpo -->
+  <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-hidden>
+  <label for="theme-toggle" class="theme-toggle-label" aria-label="Cambiar tema" role="button"></label>
+  <div class="site-wrapper">
+
+    <header class="site-header"> <!---CABEZA--> 
+        <div id="cebcera" class="header-inner"> <!-- CABECERA --> 
+    <nav>
+        <ul> <!-- Al darle a la imagen de manda a otra pagina -->
+            <a title="HOME" href="home.HTML"><img src="Imagenes/LOGO.png" alt="PORTAFOLIO" width="200" /></a> 
+            <a title="PORTAFOLIO" href="porfolio.HTML"><img src="Imagenes/pOR.png" alt="PORTAFOLIO" width="150"></a>
+            <a title="CONTACTO" href="contacto.HTML"><img src="Imagenes/Conatact.png" alt="PORTAFOLIO" width="150"/></a>
+            <a title="QUIEN SOY" href="Quien soy.HTML"><img src="Imagenes/Persona.png" alt="PORTAFOLIO" width="150"></a>
+        </ul>
+    </nav>
+        </div>
+    
+    </header>
+
+<main>     <!-- LA INFORMACION PRINCIPAL DE LA PAGINA -->
+    
+  <div id="main-content" class="main-content container">
+    <h1 class="page-title">MIS CONTACTOS</h1>
+    <h3 class="intro">AQUI PUEDES CONTACTAR CONMIGO Y CONSULTAR LOS PRECIOS</h3>
+
+    <h1 class="page-title">PRECIOS</h1> 
+
+    <!-- USO DE  FLEX PARA AJUSTAR LA TABLA Y EL FORMULARIO A LOS DISPOSITIVOS DE TAMAÑO DIFERENTE-->
+    <div class="flex-row">
+      
+      <!-- TABLA -->
+      <table class="prices-table">
+        <thead>
+          <tr>
+            <th>Categoria</th>
+            <th>Cantidad</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>TEXTURADO</td>
+            <td>1</td>
+            <td>25€</td>
+          </tr>
+          <tr>
+            <td>MODELADO</td>
+            <td>1</td>
+            <td>45€</td>
+          </tr>
+          <tr>
+            <td>ANIMACION</td>
+            <td>5 SEC</td>
+            <td>10€</td>
+          </tr>
+          <tr>
+            <td>EDICION DE VIDEO</td>
+            <td>1 MIN</td>
+            <td>5€</td>
+          </tr>
+        </tbody>
+      </table>
+    
+      <!--FORMULARIO-->
+
+      <form action="https://script.google.com/macros/s/AKfycbx0hfbB0WzyVEHOLH0W-7MQ2OIhl1miKQ-Mhx3FasGDDK65ncG9Mn1H5TuR47HC9rKu/exec?spreadsheetId=1X3132sx6U62YpKPXfacMgHcEjRg-i9MoO1nCgNmd2JU&sheetId=0&version=1" method="post" class="contact-form">
+        <label for="NOMBRE">NOMBRE:</label><br>
+        <input type="text" id="NOMBRE" name="NOMBRE" required><br><br>
+
+        <label for="correo">CORREO:</label><br>
+        <input type="email" id="correo" name="correo" required><br><br>
+
+        <label for="Tipo de contenido"></label>
+        <label for="Categoria">Categoria:</label><br>  <!-- select da una seleccion y option las opciones-->
+        <select id="Tipo de pedido" name="Tipo de pedido">
+            <option value="texturado y color">texturado y color</option>
+            <option value="Animacion">Animacion</option>
+            <option value="Modelado">Modelado</option>
+            <option value="Edicion de video">Edicion de video</option>
+            </select><br><br>
+            <label for="pedido">Datos del pedido:</label>
+
+<textarea id="pedido" name="pedido" rows="5" cols="33" maxlength="200" >
+Describe tu pedido
+
+</textarea><br><br> <!-- area de texto para describrir el pedido-->
+<label for="Fecha limite">Fecha limite:</label>
+<input type="date"><br><br>
+
+<label for="Tipo de pago"></label>
+  Tipo de pago:
+    <div id="Tipo-de-pago" class="tipo-pago"></div>
+    <input type="radio" name="opcion" value="Tarjeta"> Tarjeta
+    <input type="radio" name="opcion" value="Tranferencia"> Tranferencia
+    <input type="radio" name="opcion" value="PayPal"> PayPal
+    <input type="radio" name="opcion" value="Cripto"> Cripto
+    <br><br>
+
+
+    <input type="radio" name="terminos" value="Acepto"> Acepto los terminos y condiciones <a href="terminos-de-uso.html">Leer</a>
+
+    <br><br>
+
+    <input type="reset" class="btn-reset">
+       
+
+        <button type="submit" class="btn btn-primary">
+          Enviar
+        </button>
+      </form>
+</main>
+
+<hr>
+
+        <footer class="site-footer"> <!-- PIE DE PAGINA -->
+
+      <div id="NAVEGACIONPIE" class="indice">     <!-- FLEX DE AJUSTE -->
+    <div>
+      <h4>ÍNDICE</h4>
+      <nav>
+        <ul class="links">
+          <li><a href="porfolio.html">PORTAFOLIO </a></li>
+          <li><a href="contacto.html">CONTACTO</a></li>
+          <li><a href="Quien soy.html">QUIÉN SOY</a></li>
+        </ul>
+      </nav>
+    </div>
+
+
+    <div id="Formulario"> <!-- PARA QUE EL USUARIO SE PUEDA SESCRIBIRRSE A LAS NOTIFICANES -->
+            <form action="https://script.google.com/macros/s/AKfycbx0hfbB0WzyVEHOLH0W-7MQ2OIhl1miKQ-Mhx3FasGDDK65ncG9Mn1H5TuR47HC9rKu/exec?spreadsheetId=1X3132sx6U62YpKPXfacMgHcEjRg-i9MoO1nCgNmd2JU&sheetId=0&version=1" method="post" class="subscribe-form"> <!-- Tabla para que el usuario se sucriba-->
+                <h2 class="subscribe-title">Suscribete</h2>
+    <label for="NOMBRE">NOMBRE:</label>
+    <input type="text" id="NOMBRE" name="NOMBRE" required>
+    <br><br>
+
+    <label for="CORREO">CORREO:</label>
+    <input type="text" id="correo" name="correo" required>
+    <br><br>
+    <input type="submit" value="Suscribirse">
+            </form>
+
+        </div> <!-- lOS LINKS EXTERNOS DE LA WEB -->
+        
+         <nav class="social-nav">
+            <ul>
+                <h4>SÍGUEME</h4>
+                <a title="YOUTUBE" href="https://www.youtube.com/"><img src="Imagenes/YOUTUBE.png" alt="YOUTUBE" width="50" /></a> 
+                <a title="INSTA" href="https://www.instagram.com"><img src="Imagenes/iNSTA.png" alt="INSTA" width="50" /></a>
+                <a title="X" href="https://x.com/"><img src="Imagenes/Xred.png" alt="X" width="50"></a>
+                <a title="ArtStation" href="https://www.artstation.com/?sort_by=community&dimension=all"><img src="Imagenes/Art.png" alt="ArtStation" width="50"></a>
+            </ul>
+        </nav>
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3141.2876108269984!2d-0.9106450056573697!3d38.06368252305452!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd63a203de6f2b4f%3A0xe43890799d2a71c9!2sIES%20Paco%20Ruiz!5e0!3m2!1ses!2ses!4v1763327089972!5m2!1ses!2ses"
+ width="300" height="250" 
+class="map-embed" allowfullscreen loading="lazy" 
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>  <!--  representa un contexto de navegación anidado, el cual permite incrustrar otra página HTML en la página actual.-->
+
+    </div>
+<hr>
+    <address class="site-address">
+        <h>Creado por <strong>ZAKHAR </strong></h><br>     <!--strong en negrita  -->
+        <H>Correo </H>
+    </address>
+
+    <p class="copyright"><small>DERECHOS DE ZAKERII</small></p>     <!-- lETRA PEQUEÑA -->
+
+
+        </footer>
+
+</div>
+</body> 
+</html>

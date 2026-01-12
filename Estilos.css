@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Evita que el padding ensanche los elementos fuera de la pantalla */
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden; /* Corta cualquier contenido que sobresalga horizontalmente */
+}
+
+
+
+:root { /*representa la raíz de un documento, dentro de un documento HTML representa a la etiqueta*/
+  --bg: oklch(0.15 0.025 255);
+  --text:hsl(203 100% 95%);
+  --card: #616161;
+  --muted: rgba(60,60,128,0.664);
+  --accent: #ffffff;
+  --transition-time: 2000ms;
+  text-shadow: #000000 2px 2px 4px; /* Sombra para mejorar la legibilidad */
+}
+
+@media (prefers-color-scheme: light) { /*permite aplicar estilos de forma condicional según las características del dispositivo o del navegador, como el ancho de pantalla, la orientación o el tipo de medio*/
+  :root {
+    --bg-light: oklch(1 0.02 235);
+    --text: #111111;
+    --card: #EFEFEF;
+    --muted: rgba(0,0,0,0.06);
+    --accent: hsl(211 96% 2%);
+  }
+}
+
+body {  
+    background-color: var(--bg);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background-color var(--transition-time), color var(--transition-time);
+    -webkit-transition: background-color var(--transition-time), color var(--transition-time);
+    -moz-transition: background-color var(--transition-time), color var(--transition-time);
+    }
+
+    .galeria img {
+    max-width: 50%; /* La imagen nunca será más ancha que su contenedor */
+    height: auto;    /* Mantiene la proporción original */
+    display: inline-block;
+    margin: 10px;
+}
+
+hr {
+    border: 1px solid #555;
+    margin: 20px 0;
+}
+h1, h2, h3, h4, h5, h6, p {
+    color: var(--text);
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.subscribe-title {
+    text-align: center;
+    color: var(--text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+footer {
+    padding: 20px 0;
+    text-align: center;
+    transition: background-color var(--transition-time), color var(--transition-time);
+    -webkit-transition: background-color var(--transition-time), color var(--transition-time);
+    -moz-transition: background-color var(--transition-time), color var(--transition-time);
+    -ms-transition: background-color var(--transition-time), color var(--transition-time);
+    -o-transition: background-color var(--transition-time), color var(--transition-time);
+}
+.navegacion-footer a {
+    text-decoration: none;
+    margin: 0 10px;
+}
+#NAVEGACIONPIE .links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-shadow: 2px 2px 4px #000000;
+    /*Sombra para mejorar la legibilidad*/
+    font-weight: bold   ;
+}
+.links a {
+    color: var(--text);
+    text-decoration: none;  /* 4. Quita el subrayado */
+    line-height: 1.5;       /* Espacio entre cada enlace */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+a {
+  text-decoration: none;
+  color: var(--accent); 
+} 
+
+/* Al pasar el cursor sobre el enlace */
+a:hover {
+  text-decoration: underline; /* Muestra el subrayado */
+  color: var(--text); /*puede ser utilizada como valor en cualquier propiedad de un elemento*/
+}
+
+terms-of-use {
+    text-align: left;
+    margin: 20px;
+    padding: 10px;
+    background-color: var(--card);
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} 
+
+
+
+main{
+    transition: background-color var(--transition-time), color var(--transition-time);
+    -webkit-transition: background-color var(--transition-time), color var(--transition-time);
+    -moz-transition: background-color var(--transition-time), color var(--transition-time);
+    -ms-transition: background-color var(--transition-time), color var(--transition-time);
+    -o-transition: background-color var(--transition-time), color var(--transition-time);
+}
+
+
+.linea-animada {
+  width: 100%;
+  height: 10px; /* Grosor de la línea */
+  margin: auto;
+  background-color: blue;
+  animation: cambiarColor 4s infinite alternate; /* Nombre, duración, repeticiones, dirección */
+}
+
+@keyframes cambiarColor {
+  0% { background-color: blue; }
+  50% { background-color: red; }
+  100% { background-color: green; }
+}
+
+
+/* Theme toggle  : checkbox + label + wrapper */
+.theme-toggle { position: absolute; left: -9999px; }
+.theme-toggle-label { position: fixed; top: 16px; right: 16px; background: var(--card); color: var(--text); border-radius: 20px; padding: 20px; cursor: pointer; z-index: 9999; box-shadow: 0 2px 6px rgba(0,0,0,0.2); transition: background-color var(--transition-time), color var(--transition-time); -webkit-border-radius: 20px; -moz-border-radius: 20px; -ms-border-radius: 20px; -o-border-radius: 20px; }
+
+/* Cuando el checkbox está checked aplicamos variables de tema claro al wrapper */
+.theme-toggle:checked ~ .site-wrapper { --bg: #F7F7F7; --text: #111111; --card: #EFEFEF; --muted: rgba(0,0,0,0.06); --accent: #000000; }
+
+/* Wrapper que recoge las variables y pinta la UI */
+.site-wrapper { background-color: var(--bg); color: var(--text); min-height: 200vh; transition: background-color var(--transition-time), color var(--transition-time); }
+.site-wrapper a { color: var(--accent); }
+
+/* Icono dinámico para el toggle  */
+.theme-toggle-label::after { content: '🌙'; font-size: 20px; display: inline-block; }
+.theme-toggle:checked + .theme-toggle-label::after { content: '☀️'; font-size: 20px; display: inline-block; }
+
+/* Componentes que siguen las variables */
+.site-header { background-color: var(--bg); color: var(--text); }
+.main-content { background-color: var(--bg); color: var(--text); padding: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+.site-footer { background-color: var(--bg); color: var(--text); }
+.contact-form { background-color: var(--card); color: var(--text); border-radius: 10px; padding: 20px; }
+.copyright { background-color: var(--muted); color: var(--text); }
